@@ -1,3 +1,4 @@
-按理说Wiki什么的放在gayhub会比较好……不过鉴于bot正好有个mediawiki推送，打算先借用那个实现bot内帮助系统，因此目前wiki会先放在我的mediawiki站上，不过日后会复制过来（咕咕咕）
+目前wiki只有部署教程，以后会慢慢把各模块的使用方法贴上来的 ~~（咕咕咕）~~。
 
-[点这里前往wiki](https://wiki.koishichan.top)
+如果要查看各功能模块的使用方法，请直接向bot发送`help`
+
